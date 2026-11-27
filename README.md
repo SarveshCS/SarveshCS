@@ -44,10 +44,15 @@ Email: [sarveshmishra.py@gmail.com](mailto:sarveshmishra.py@gmail.com)
 
 ## Visual GitHub Summary
 
-A snapshot of my GitHub contributions, repository activity, and most-used languages.
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=SarveshCS&show_icons=true&theme=radical&count_private=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SarveshCS&layout=compact&theme=radical&hide=Jupyter%20Notebook)
-
-![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=SarveshCS&theme=radical)
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=SarveshCS&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&bg_color=00000000"
+    width="47%"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-profiles-insights.vercel.app/api/insight?username=sarveshcs&card=streak&theme=tokyonight&transparent=true"
+    width="51%"
+    alt="GitHub Contribution Streak"
+  />
+</div>
